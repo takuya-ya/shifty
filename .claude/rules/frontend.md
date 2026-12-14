@@ -14,7 +14,7 @@ paths:
   - **Server State**: TanStack Query (React Query)
   - **Global/UI State**: Zustand (必要に応じて)
   - **Form**: React Hook Form + Zod
-- **Styling**: Tailwind CSS / shadcn/ui + Radix UI
+- **Styling**: Tailwind CSS / shadcn/ui + Base UI
 - **Utilities**: date-fns (日付操作の標準), dnd-kit (ドラッグ&ドロップ操作)
 - **API Client**: fetch API + 独自 wrapper (shared/api)
 - **Testing**: Vitest + React Testing Library
