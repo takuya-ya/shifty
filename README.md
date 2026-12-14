@@ -196,7 +196,7 @@ Phase1では最小構成で実装し、将来的なスケールにも対応可�
 - **言語**：TypeScript 5.9
 - **ビルドツール**：Vite 5.x
 - **UI**：Tailwind CSS 3.x
-    - shadcn/ui、Radix UI を必要に応じて採用
+    - shadcn/ui、Base UI を必要に応じて採用
 
 ---
 
